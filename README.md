@@ -75,3 +75,6 @@ http://localhost:5000
 ## Project Concept
 
 This project shows how a website can retrieve data from a database using Node.js and display it on the frontend.
+
+<img width="1366" height="723" alt="Screenshot (197)" src="https://github.com/user-attachments/assets/72c2bd60-cb27-4ad4-91a2-716635f3a3b2" />
+
